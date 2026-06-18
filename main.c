@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 // Inclua os headers das funções aqui
-// #include "funcao_soma.h"
+#include "funcao_soma.h"
 // #include "funcao_subtracao.h"
 // #include "funcao_multiplicacao.h"
 // #include "funcao_divisao.h"
