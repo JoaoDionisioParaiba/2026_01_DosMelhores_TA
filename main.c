@@ -13,8 +13,8 @@ int main() {
     // Chamadas para as funções desenvolvidas pelos membros do grupo
     // Exemplo de como as chamadas ficarão após a implementação:
 
-    int resultado_soma = somar(10, 5);
-    printf("Soma (10 + 5): %d\n", resultado_soma);
+    int resultado_soma = somar(5, 3); // <<< Adicionado/Descomentado
+    printf("Soma (5 + 3): %d\n", resultado_soma);
 
     // int resultado_subtracao = subtrair(20, 8);
     // printf("Subtracao (20 - 8): %d\n", resultado_subtracao);
